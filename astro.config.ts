@@ -16,9 +16,9 @@ export default defineConfig({
     components: {
       Search: './src/components/starlight/Search.astro'
     },
-    social: {
-      github: 'https://github.com/TheOtterlord/starlight-auth'
-    },
+    social: [
+      { icon: "github", label: "GitHub", href: "https://github.com/TheOtterlord/starlight-auth" }
+    ],
     sidebar: [{
       label: 'Guides',
       items: [
